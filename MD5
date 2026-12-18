@@ -1,12 +1,12 @@
-ae138b1e2f7153ed88e7da040aad6430 *DESCRIPTION
+9553b3db51ac6d63b2c0c32391f666a7 *DESCRIPTION
 3aeca50e1516129ca76090e6fd5e8628 *NAMESPACE
-0f674709b36ae02f13ca86a5cdf7fc80 *NEWS.md
+bf4a116c4da280ae736f722d5bcd0bbc *NEWS.md
 0c28cb045925f35f74c58a21f14f6b9e *R/BinomialModel.R
 50ff5f1c3bdf60ad2c06a631d083ef19 *R/CIBERSORT.R
 5fb0dd444d488d7e43b3c96f1bb4615a *R/EPIC_helper.R
 45c5ccc1acf6b501ec790f543bdd12a2 *R/IPS_calculation.R
 6342178a5e4a700df641fa01f32dc72a *R/IPS_helper.R
-06081782b78a5e16a8fda73aa408dc71 *R/LR_cal.R
+168c2ae74907e4cd7d74b4ac404e12ad *R/LR_cal.R
 d092b11f212c73eac2c360df9485c0bb *R/PrognosticModel.R
 35cbbcbd98589836f70f5e7f62dde764 *R/add_riskscore.R
 78a74f9041ef6af2488beec481289f97 *R/anno_eset.R
@@ -52,10 +52,11 @@ db0b0a03ea59b2536e99196212b60018 *R/get_cols.R
 b4808ae23ee8115e1f06166a81b3ec9b *R/get_cor_matrix.R
 53b850ef1b78dfe11b4700ae2fb3df4d *R/get_sig_sc.R
 bb5f225fc3bdfd2f35296dd01ad50000 *R/globalVariables.R
+3c5b1792fcd9cea03b4b78d777fd9e7b *R/heatmap_compat.R
 bd64847bc9cfc7ac5bb088f714773e6c *R/high_var_fea.R
 7a93cd60849d5784828baf7596f61cdc *R/imports.R
 f51dbd98dd9bd10b38725ef74eba6ee5 *R/internal.R
-a875a618bc2e01c2418c38123e817ff2 *R/iobr_cor_plot.R
+079a31f8d668f8f5950b257cb95622ff *R/iobr_cor_plot.R
 f9ba82a8e32858bf1736cafbb44b71e0 *R/iobr_deconvo_pipeline.R
 ad890fbec103bb42d8b154b93cf5c6f8 *R/iobr_deg.R
 fb98e15be41c25b075801099434ef9a2 *R/iobr_pca.R
@@ -84,7 +85,7 @@ fd41f382ca93eec8db8f8cd851964ef9 *R/select_method.R
 40406926ac046c4e576dcd1a64d036fe *R/sig_box_batch.R
 9a5df860ecc8fb3d9a535db80262a585 *R/sig_forest.R
 e6cca49ea0009eae0be26ef113201fae *R/sig_gsea.R
-dcc281208a6b8cd8918c4d67d84364af *R/sig_heatmap.R
+059f199b5c8c00624da2e779625557b1 *R/sig_heatmap.R
 21875683023e0e8414e6489f3109908a *R/sig_pheatmap.R
 28238fedbddab60cbdcd07ce50bd19c3 *R/sig_roc.R
 13021cc7433fe485c4d5f701d6ca3ce5 *R/sig_surv_plot.R
@@ -95,7 +96,7 @@ dcc281208a6b8cd8918c4d67d84364af *R/sig_heatmap.R
 e7de28f24e9cd59b1decce319a70bbab *R/timer.R
 44f5f921e9d37d9e7f61c328d6065206 *R/tme_cluster.R
 fbd2393c426946b5e96d373f19e03b4e *R/transform_data.R
-7684906f0a934e9469cf3d9e0a9753ce *R/xCell.R
+db576ea657e51a9e0738ea7e015e83e0 *R/xCell.R
 e43b1f0e75ed4714fb40f910f460351e *R/zzz.R
 a5af564f050405a1f2a505cb81b2a486 *README.md
 853e6485136c3bda7c7d55d2949a0d4f *build/vignette.rds
@@ -111,7 +112,7 @@ b08cb9dc1c65f57f8bc6e40c4146263e *inst/CITATION
 12691f1a4a5fc9685a53c10925b3eb3b *inst/WORDLIST
 4ee2f7d84200b0e216d61e8ec726eaa2 *inst/doc/IOBR-user-manual.R
 79807b3b5753c28bdda4be1cc0756722 *inst/doc/IOBR-user-manual.Rmd
-1998234ea4c9b699acb526ced382daae *inst/doc/IOBR-user-manual.html
+6cc3d98a64fe7a965b0d48235cd9a8af *inst/doc/IOBR-user-manual.html
 944af31812c3f2aa61526074604e1c77 *inst/extdata/genes.txt
 0d3b3651b4dcd7fb113c0942a4135292 *inst/extdata/probesets.txt
 68062c328f149db4344c048de9f5c9d6 *man/BinomialAUC.Rd
